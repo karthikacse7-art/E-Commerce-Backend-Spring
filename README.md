@@ -1,10 +1,10 @@
 # E-Commerce Backend – Spring Boot
 
-A RESTful E-Commerce Backend application built using Java and Spring Boot. This project provides APIs to manage products with MySQL database integration.
+A RESTful E-Commerce Backend application developed using Java and Spring Boot with MySQL database integration.
 
 ## Project Overview
 
-The E-Commerce Backend is designed to provide server-side functionality for an online shopping application. It allows users to create, view, search, update, and delete product information through REST APIs.
+This project provides backend services for an online shopping application. It allows users to manage product information through REST APIs.
 
 ## Technologies Used
 
@@ -21,13 +21,13 @@ The E-Commerce Backend is designed to provide server-side functionality for an o
 ## Features
 
 - Add new products
-- Retrieve all products
+- View all products
 - Search products by ID
-- Update existing products
+- Update product details
 - Delete products
 - Validate product information
 - Store product data in MySQL
-- RESTful API architecture
+- Health check API
 
 ## Project Structure
 
@@ -59,26 +59,17 @@ src/main/java/com/ecommerce/
 
 This project uses MySQL.
 
-Create a database named `ecommerce` and configure the database credentials in:
-
-`src/main/resources/application.properties`
+Create a database named `ecommerce` and configure credentials locally in `application.properties`.
 
 Never commit real database passwords to GitHub.
 
 ## Run the Application
 
-1. Clone the repository.
-2. Open the project in your IDE or Codespaces.
-3. Configure your MySQL database.
-4. Run the following command:
-
 ```bash
 ./mvnw spring-boot:run
 ```
 
-The application runs on:
-
-`http://localhost:8080`
+Application URL: `http://localhost:8080`
 
 ## API Testing
 
@@ -92,7 +83,7 @@ curl http://localhost:8080/api/products
 
 ## Project Status
 
-Core product management APIs have been implemented and tested successfully.
+Product CRUD operations and the health check API have been implemented and tested successfully.
 
 ## Author
 
